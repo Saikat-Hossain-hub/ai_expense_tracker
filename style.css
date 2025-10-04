@@ -1,0 +1,117 @@
+
+body {
+    background-color: #408edb;  /* Navy blue background */
+    color: #ffffff;             /* White text for contrast */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h2, h5 {
+    color: #ffffff;
+}
+
+/* Links */
+a {
+    color: #00d1ff;  /* Light cyan for buttons/links */
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+/*    Cards (Dashboard & Summary)*/
+.card, .summary-card {
+    background-color: #003366;  /* Darker navy for cards */
+    color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    margin-bottom: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover, .summary-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #003366;
+    color: #ffffff;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #00d1ff;
+}
+
+table th {
+    background-color: #004080; /* Slightly lighter navy */
+}
+
+table tr:hover {
+    background-color: #00264d;  /* Dark hover effect */
+}
+
+table td.category {
+    font-weight: bold;
+}
+
+/* Buttons */
+button, .btn {
+    background-color: #15b3f7;
+    color: #001f3f;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+button:hover, .btn:hover {
+    background-color: #0099cc;
+    color: #ffffff;
+}
+
+/* Forms*/
+input, select, textarea {
+    background-color: #3d90e2;
+    color: #ffffff;
+    border: 1px solid #00d1ff;
+    padding: 10px;
+    border-radius: 5px;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #b3d1ff;
+}
+
+/* Pie Chart */
+#expenseChart {
+    background-color: #0bc74a;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Responsive*/
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .card, .summary-card {
+        margin-bottom: 15px;
+    }
+}
